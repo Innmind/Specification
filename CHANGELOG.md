@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+
+- Requires `innmind/static-analysis:~2.1`
+
 ## 4.2.0 - 2026-04-06
 
 ### Changed
